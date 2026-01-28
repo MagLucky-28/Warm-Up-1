@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warmup 1</title>
+<style>
+    .body{
+       font-family: 'Courier New', Courier, monospace;
+    }
+    .box{
+        padding: 20px;
+        margin: 10px;
+        border-radius: 30px;
+        background-color: lightgreen ;
+        max-width: 30%;
+        font-family: 'Courier New', Courier, monospace;
+    }
+    .box1{
+        padding: 20px;
+        margin: 10px;
+        border-radius: 30px;
+        background-color: lightblue;
+        max-width: 30%;
+        font-family: 'Courier New', Courier, monospace;
+    }
+    .box2{
+        padding: 20px;
+        margin: 10px;
+        border-radius: 30px;
+        background-color: lightpink;
+        max-width: 30%;
+        font-family: 'Courier New', Courier, monospace;
+    }
+    .box3{
+        padding: 20px;
+        margin: 10px;
+        border-radius: 30px;
+        background-color: lightgoldenrodyellow;
+        max-width: 30%;
+        font-family: 'Courier New', Courier, monospace;
+    }
+</style>
+</head>
+<body>
+    <div class="body">
+        <div class="box">
+            <h2>Add Two Numbers</h2>
+
+            <input type="number" id="num1" placeholder="Enter First Number">
+            <input type="number" id="num2" placeholder="Enter Second Number">
+            <br>
+
+            <button onclick="Sum()">Calculate</button>
+
+            <div id="result1"></div>
+
+        </div>
+
+        <script>
+            function Sum(){
+                let n1 = Number(document.getElementById("num1").value);
+                let n2 = Number(document.getElementById("num2").value);
+
+                let Res_sum = n1 + n2
+
+                document.getElementById("result1").innerHTML = "Result: "+ Res_sum;
+            } 
+        </script>
+
+        <div class="box1">
+            <h2>Subtract Two Numbers</h2>
+
+            <input type="number" id="num3" placeholder="Enter First Number">
+            <input type="number" id="num4" placeholder="Enter Second Number">
+            <br>
+
+            <button onclick="Difference()">Calculate</button>
+
+            <div id="result2"></div>
+
+        </div>
+
+        <script>
+            function Difference(){
+                let n1 = Number(document.getElementById("num3").value);
+                let n2 = Number(document.getElementById("num4").value);
+
+                let Res_diff = n1 - n2
+
+                document.getElementById("result2").innerHTML = "Result: "+ Res_diff;
+            } 
+        </script>
+
+        <div class="box2">
+            <h2>Multiply Two Numbers</h2>
+
+            <input type="number" id="num5" placeholder="Enter First Number">
+            <input type="number" id="num6" placeholder="Enter Second Number">
+            <br>
+
+            <button onclick="prod()">Calculate</button>
+
+            <div id="result3"></div>
+
+        </div>
+
+        <script>
+            function prod(){
+                let n1 = Number(document.getElementById("num5").value);
+                let n2 = Number(document.getElementById("num6").value);
+
+                let Res_prod = n1 * n2
+
+                document.getElementById("result3").innerHTML = "Result: "+ Res_prod;
+            } 
+        </script>
+        <div class="box3">
+            <h2>Divide Two Numbers</h2>
+
+            <input type="number" id="num7" placeholder="Enter First Number">
+            <input type="number" id="num8" placeholder="Enter Second Number">
+            <br>
+
+            <button onclick="quot()">Calculate</button>
+
+            <div id="result4"></div>
+
+        </div>
+
+        <script>
+            function quot(){
+                let n1 = Number(document.getElementById("num7").value);
+                let n2 = Number(document.getElementById("num8").value);
+
+                let Res_quot = n1 / n2
+
+                document.getElementById("result4").innerHTML = "Result: "+ Res_quot;
+            } 
+        </script>
+    </div>
+</body>
+</html>
